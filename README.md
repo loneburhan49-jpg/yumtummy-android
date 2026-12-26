@@ -1,2 +1,0 @@
-# yumtummy-android
-yumtummy-android
